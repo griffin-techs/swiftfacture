@@ -1,0 +1,1365 @@
+{
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "about": "À propos",
+    "receipt": "Reçu",
+    "invoice": "Facture",
+    "customers": "Clients",
+    "estimate": "Devis"
+  },
+  "buttons": {
+    "premium": "Premium",
+    "account": "Compte",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "download": "Télécharger",
+    "print": "Imprimer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer",
+    "upgrade": "Mettre à niveau",
+    "startFreeTrial": "Commencer l'essai gratuit",
+    "createInvoice": "Créer une facture",
+    "openReceipt": "Ouvrir un reçu",
+    "viewPricing": "Voir les tarifs",
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "createAccount": "Créer un compte",
+    "continueWithGoogle": "Continuer avec Google",
+    "continueWithGitHub": "Continuer avec GitHub",
+    "createReceipt": "Créer un Reçu",
+    "newInvoice": "Nouvelle Facture",
+    "manageCustomers": "Gérer les Clients"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "warning": "Attention",
+    "confirm": "Confirmer",
+    "mostPopular": "PLUS POPULAIRE",
+    "pricePerMonth": "Prix par mois*",
+    "all": "Tous",
+    "none": "Aucun",
+    "optional": "Optionnel",
+    "required": "Requis",
+    "search": "Rechercher...",
+    "retry": "Réessayer",
+    "noResults": "Aucun résultat trouvé",
+    "showing": "Affichage de {{from}} à {{to}} sur {{total}} entrées",
+    "itemsPerPage": "Éléments par page"
+  },
+  "brand": {
+    "name": "SwiftFacture",
+    "tagline": "Rapide & Professionnel"
+  },
+  "language": {
+    "french": "Français",
+    "english": "Anglais"
+  },
+  "premium": {
+    "title": {
+      "yearly": "Économisez de l'argent avec nos plans annuels",
+      "monthly": "Obtenez un essai gratuit de 30 jours avec nos plans mensuels"
+    },
+    "subtitle": {
+      "yearly": "Économisez jusqu'à 15% du prix en sélectionnant nos plans annuels ou passez à nos plans mensuels pour obtenir un essai gratuit de 30 jours.",
+      "monthly": "Choisissez n'importe quel plan pour obtenir un essai de 30 jours et ne payez qu'après la fin de l'essai - vous pouvez annuler à tout moment. Passez au paiement annuel pour obtenir 15% de réduction."
+    },
+    "billing": {
+      "yearly": "Payer annuellement et économiser",
+      "monthly": "Payer mensuellement et obtenir un essai gratuit"
+    },
+    "plans": {
+      "free": "GRATUIT",
+      "starter": "DÉBUTANT",
+      "pro": "PRO",
+      "growth": "CROISSANCE"
+    },
+    "features": {
+      "customers": "clients",
+      "unlimitedCustomers": "Clients illimités",
+      "invoicesEstimates": "factures et devis",
+      "unlimitedInvoicesEstimates": "Factures et devis illimités",
+      "premiumDeliveries": "livraisons premium",
+      "premiumDeliveriesNotIncluded": "Livraisons premium (non incluses)",
+      "androidIosApps": "Applications Android et iOS",
+      "convertEstimates": "Convertir les devis en factures",
+      "timeTracking": "Suivi du temps",
+      "recurringInvoices": "Factures récurrentes",
+      "paymentSchedules": "Échéanciers de paiement",
+      "multipleTradeNames": "Noms commerciaux multiples"
+    },
+    "services": {
+      "title": "Services premium",
+      "sendInvoicesByPost": {
+        "title": "Envoyer des factures par courrier",
+        "desc": "Oubliez l'impression, les timbres, les enveloppes et la poste. Nous nous occupons de tout pour vous."
+      },
+      "sendPaymentReminders": {
+        "title": "Envoyer des rappels de paiement amicaux",
+        "desc": "Assurez-vous d'être payé en programmant des rappels de paiement automatiques."
+      },
+      "convertEstimatesToInvoices": {
+        "title": "Convertir les devis en factures",
+        "desc": "Convertissez les devis en factures d'un clic et divisez les devis en plusieurs factures."
+      },
+      "improveCashFlow": {
+        "title": "Améliorez la trésorerie et réduisez les risques avec les échéanciers de paiement",
+        "desc": "Demander un acompte est un excellent moyen de sécuriser l'engagement de votre client à payer intégralement"
+      },
+      "freeTrialMonthly": {
+        "title": "Essai gratuit de 30 jours (plans mensuels uniquement)",
+        "desc": "Essayez ce service avec un essai gratuit de 30 jours, annulez à tout moment."
+      },
+      "sendEInvoices": {
+        "title": "Envoyer des factures électroniques",
+        "desc": "Envoyez des factures électroniques aux clients du secteur public ou aux entreprises."
+      },
+      "timeTracking": {
+        "title": "Suivi du temps",
+        "desc": "Gagnez du temps en transformant les heures suivies en factures d'un seul clic."
+      },
+      "multipleTradeNames": {
+        "title": "Noms commerciaux multiples",
+        "desc": "Ajoutez plus d'un nom commercial à votre compte."
+      },
+      "increaseCustomerDatabase": {
+        "title": "Augmentez la taille de votre base de données clients",
+        "desc": "Stockez plus de clients dans votre compte au fur et à mesure que votre entreprise grandit."
+      },
+      "frequentImprovements": {
+        "title": "Améliorations fréquentes",
+        "desc": "Tous nos plans incluent des mises à jour mensuelles du produit sans frais supplémentaires."
+      }
+    },
+    "vatDisclaimer": "*Prix hors TVA. Si votre entreprise est enregistrée pour la TVA dans le domicile de l'entreprise, vous n'êtes pas tenu de payer la TVA sur les services achetés auprès de SwiftFacture. Cependant, si vous n'êtes pas enregistré pour la TVA, vous serez facturé au taux finlandais de TVA (25,5%) sur tous les services achetés auprès de SwiftFacture."
+  },
+  "about": {
+    "title": "SwiftFacture — factures et reçus simples",
+    "subtitle": "Créez des factures et des reçus professionnels en quelques secondes. Sélectionnez un modèle, remplissez les détails de votre client et des articles et exportez un PDF — aucun stockage côté serveur requis.",
+    "howItWorks": {
+      "title": "Comment ça marche",
+      "subtitle": "Un flux en 3 étapes pour créer, personnaliser et envoyer des factures rapidement.",
+      "steps": {
+        "create": {
+          "title": "Créer",
+          "desc": "Remplissez rapidement les champs Facturer à / Expédier à et les articles."
+        },
+        "customize": {
+          "title": "Personnaliser",
+          "desc": "Changez de modèles et prévisualisez avant d'exporter."
+        },
+        "send": {
+          "title": "Envoyer",
+          "desc": "Générez un PDF et partagez avec les clients instantanément."
+        }
+      }
+    },
+    "features": {
+      "editableTemplates": {
+        "title": "Modèles modifiables",
+        "desc": "Plusieurs modèles modernes avec aperçu en direct et sortie optimisée pour l'impression."
+      },
+      "pdfExport": {
+        "title": "Export PDF",
+        "desc": "PDFs prêts pour le client générés dans le navigateur sans backend."
+      },
+      "autoCalculations": {
+        "title": "Calculs automatiques",
+        "desc": "Gestion automatique des taxes, totaux et devises pour une création rapide de factures."
+      },
+      "privacyFirst": {
+        "title": "Confidentialité d'abord",
+        "desc": "Toutes les données restent dans votre navigateur sauf si vous choisissez de les exporter ou de les partager."
+      }
+    },
+    "tips": {
+      "title": "Conseils et meilleures pratiques",
+      "saveDrafts": "Enregistrez les brouillons localement pour éviter de perdre les progrès.",
+      "clearDescriptions": "Utilisez des descriptions d'articles claires pour une meilleure communication client.",
+      "verifyTaxCurrency": "Vérifiez les taxes et la devise avant d'exporter le PDF final."
+    },
+    "faq": {
+      "title": "Questions fréquemment posées",
+      "dataStorage": {
+        "q": "Où sont stockées mes données ?",
+        "a": "Vos données sont stockées localement dans votre navigateur (localStorage). Elles ne quittent pas votre appareil sauf si vous exportez ou partagez le fichier généré."
+      },
+      "customizeTemplates": {
+        "q": "Puis-je personnaliser les modèles ?",
+        "a": "Les modèles sont prédéfinis pour l'instant. Vous pouvez changer de modèles et les futures versions pourraient inclure des contrôles de style plus approfondis."
+      },
+      "pdfSecurity": {
+        "q": "Les PDFs générés sont-ils sécurisés ?",
+        "a": "Les PDFs sont générés côté client. La sécurité dépend de la façon dont vous partagez le fichier (email, drive sécurisé, etc.)."
+      }
+    },
+    "cta": {
+      "title": "Prêt à créer votre première facture ?",
+      "subtitle": "Commencez à partir d'un modèle et générez un PDF en quelques secondes."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour",
+      "subtitle": "Connectez-vous à votre compte pour continuer"
+    },
+    "register": {
+      "title": "Créez votre compte",
+      "subtitle": "Rejoignez-nous aujourd'hui et commencez"
+    },
+    "form": {
+      "firstName": "Prénom",
+      "lastName": "Nom de famille",
+      "email": "Adresse e-mail",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "rememberMe": "Se souvenir de moi",
+      "forgotPassword": "Mot de passe oublié ?",
+      "placeholders": {
+        "firstName": "Jean",
+        "lastName": "Dupont",
+        "email": "vous@exemple.com",
+        "password": "••••••••"
+      }
+    },
+    "divider": "Ou continuez avec",
+    "toggle": {
+      "noAccount": "Vous n'avez pas de compte ?",
+      "hasAccount": "Vous avez déjà un compte ?",
+      "signUp": "S'inscrire",
+      "signIn": "Se connecter"
+    },
+    "footer": {
+      "terms": "Conditions d'utilisation",
+      "privacy": "Politique de confidentialité",
+      "agreement": "En continuant, vous acceptez nos"
+    },
+    "modal": {
+      "title": "Connexion requise",
+      "subtitle": "Accéder aux fonctionnalités premium",
+      "accessTitle": "Vous devez vous connecter pour accéder",
+      "benefitsTitle": "Ce que vous obtenez avec SwiftFacture :",
+      "signInButton": "Se connecter / Créer un compte",
+      "backButton": "Retour au tableau de bord",
+      "note": "Compte gratuit • Aucune carte de crédit requise • Commencez en moins de 2 minutes"
+    },
+    "features": {
+      "invoice": "Création de factures",
+      "invoiceDesc": "Créez des factures professionnelles avec des modèles personnalisables et des calculs automatiques",
+      "receipt": "Génération de reçus",
+      "receiptDesc": "Générez des reçus instantanés pour les paiements et transactions",
+      "customers": "Gestion des clients",
+      "customersDesc": "Stockez et gérez toutes les informations de vos clients en un seul endroit",
+      "estimate": "Création de devis",
+      "estimateDesc": "Créez des devis de projet détaillés et convertissez-les en factures",
+      "template": "Personnalisation de modèles",
+      "templateDesc": "Accédez aux modèles premium et personnalisez-les avec votre image de marque",
+      "default": "Fonctionnalités premium",
+      "defaultDesc": "Accédez à toutes les fonctionnalités et outils premium"
+    },
+    "benefits": {
+      "create": "Créer et sauvegarder des factures",
+      "createDesc": "Concevez des factures professionnelles et sauvegardez-les pour une utilisation future",
+      "manage": "Gérer les clients",
+      "manageDesc": "Stockez les informations client et l'historique de facturation",
+      "track": "Suivre les paiements",
+      "trackDesc": "Surveillez quelles factures sont payées ou en attente",
+      "templates": "Modèles personnalisés",
+      "templatesDesc": "Accédez aux modèles premium et aux options de branding"
+    },
+    "trust": {
+      "secure": "Sécurisé",
+      "fast": "Configuration rapide",
+      "free": "Compte gratuit"
+    },
+    "error": {
+      "title": "Erreur d'authentification",
+      "invalidEmail": "Veuillez saisir une adresse email valide.",
+      "passwordRequired": "Le mot de passe est requis.",
+      "passwordMatch": "Les mots de passe ne correspondent pas.",
+      "invalidCredentials": "Email ou mot de passe invalide. Veuillez vérifier vos identifiants et réessayer.",
+      "emailNotConfirmed": "Veuillez vérifier votre email et cliquer sur le lien de confirmation avant de vous connecter.",
+      "tooManyRequests": "Trop de tentatives de connexion. Veuillez attendre un moment avant de réessayer.",
+      "userNotFound": "Aucun compte trouvé avec cette adresse email. Veuillez vous inscrire d'abord.",
+      "networkError": "Erreur de connexion. Veuillez vérifier votre connexion internet et réessayer.",
+      "loginFailed": "Échec de la connexion. Veuillez réessayer."
+    },
+    "success": {
+      "loginTitle": "Succès !",
+      "loginMessage": "Vous avez été connecté avec succès.",
+      "accountCreated": "Compte Créé avec Succès !"
+    },
+    "verification": {
+      "title": "Compte Créé avec Succès ! 🎉",
+      "subtitle": "Vérifiez Votre Adresse Email",
+      "sentTo": "Nous avons envoyé un lien de vérification à :",
+      "emailSent": "Email de vérification envoyé à",
+      "steps": {
+        "step1": "Vérifiez votre boîte de réception (et dossier spam)",
+        "step2": "Cliquez sur le lien de vérification dans l'email",
+        "step3": "Revenez ici pour vous connecter avec votre nouveau compte"
+      },
+      "buttons": {
+        "backToLogin": "Retour à la Connexion",
+        "resendEmail": "Renvoyer l'Email"
+      },
+      "helpText": "Vous n'avez pas reçu l'email ? Vérifiez votre dossier spam ou essayez de renvoyer.",
+      "resendSuccess": "Email de Vérification Renvoyé !",
+      "resendDescription": "Veuillez vérifier your boîte de réception et dossier spam.",
+      "verifying": "Vérification de votre Email...",
+      "pleaseWait": "Veuillez patienter pendant que nous vérifions votre adresse email.",
+      "success": {
+        "title": "Email Vérifié avec Succès !",
+        "message": "Votre compte a été vérifié. Vous allez être redirigé vers la connexion.",
+        "description": "Votre compte a été vérifié avec succès. Vous pouvez maintenant accéder à toutes les fonctionnalités SwiftFacture."
+      },
+      "error": {
+        "title": "Échec de la Vérification",
+        "message": "Il y a eu une erreur lors de la vérification de votre email. Veuillez réessayer.",
+        "description": "Nous n'avons pas pu vérifier votre adresse email. Cela pourrait être dû à un lien expiré ou invalide.",
+        "invalidLink": "Lien de vérification invalide. Veuillez vérifier votre email et réessayer.",
+        "help": "Veuillez essayer de demander un nouvel email de vérification ou contacter notre équipe de support."
+      },
+      "redirecting": "Redirection vers la connexion dans",
+      "seconds": "secondes",
+      "continueToLogin": "Continuer vers la Connexion",
+      "goToLogin": "Aller à la Connexion",
+      "loginMessage": "Votre email a été vérifié. Vous pouvez maintenant vous connecter.",
+      "loginMessageFailed": "Veuillez essayer de vous connecter ou contacter le support.",
+      "footer": "Des problèmes ? Contactez notre équipe de support à support@swiftfacture.com"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Bon retour ! Voici ce qui se passe avec votre entreprise aujourd'hui.",
+    "greeting": {
+      "morning": "Bonjour",
+      "afternoon": "Bon après-midi",
+      "evening": "Bonsoir"
+    },
+    "welcome": {
+      "message": "Bienvenue sur votre tableau de bord SwiftFacture",
+      "features": {
+        "invoices": {
+          "title": "Créer des Factures",
+          "description": "Facturation professionnelle simplifiée"
+        },
+        "tracking": {
+          "title": "Suivre les Progrès",
+          "description": "Surveillez les performances de votre entreprise"
+        },
+        "payments": {
+          "title": "Être Payé Plus Vite",
+          "description": "Rationalisez votre processus de paiement"
+        }
+      }
+    },
+    "stats": {
+      "title": "Aperçu de Votre Entreprise",
+      "totalInvoices": "Total des factures",
+      "totalRevenue": "Chiffre d'affaires total",
+      "outstanding": "En attente",
+      "thisMonth": "Ce mois-ci",
+      "total": "Total"
+    },
+    "charts": {
+      "revenueOverview": "Aperçu des revenus",
+      "revenueDescription": "Performance mensuelle des revenus pour les 7 derniers mois",
+      "invoiceStatus": "Statut des factures",
+      "invoiceStatusDescription": "Répartition des statuts de factures",
+      "months": {
+        "jan": "Jan",
+        "feb": "Fév",
+        "mar": "Mar",
+        "apr": "Avr",
+        "may": "Mai",
+        "jun": "Juin",
+        "jul": "Juil"
+      },
+      "statuses": {
+        "paid": "Payé",
+        "pending": "En attente",
+        "overdue": "En retard"
+      }
+    },
+    "invoices": {
+      "title": "Factures récentes",
+      "description": "Gérer et suivre vos factures récentes",
+      "freeMonthly": "Factures mensuelles gratuites: 0/5",
+      "tabs": {
+        "all": "Toutes",
+        "outstanding": "En attente",
+        "drafts": "Brouillons",
+        "more": "Plus"
+      },
+      "search": "Rechercher des factures...",
+      "columns": {
+        "invoice": "FACTURE",
+        "customer": "CLIENT",
+        "dueDate": "DATE D'ÉCHÉANCE",
+        "amount": "MONTANT",
+        "status": "STATUT"
+      }
+    },
+    "quickActions": {
+      "title": "Actions Rapides",
+      "createInvoice": "Créer une Facture",
+      "generateReceipt": "Générer un Reçu",
+      "manageCustomers": "Gérer les Clients", 
+      "exportReports": "Exporter les Rapports",
+      "newInvoice": {
+        "title": "Nouvelle Facture",
+        "description": "Créer des factures professionnelles"
+      },
+      "newEstimate": {
+        "title": "Nouveau Devis",
+        "description": "Envoyer des estimations de projet"
+      },
+      "addCustomer": {
+        "title": "Ajouter un Client",
+        "description": "Gérer les informations client"
+      },
+      "newReceipt": {
+        "title": "Nouveau Reçu",
+        "description": "Générer des reçus de paiement"
+      }
+    },
+    "gettingStarted": {
+      "title": "Commencer avec SwiftFacture",
+      "subtitle": "Voici quelques conseils pour tirer le meilleur parti de votre expérience de facturation"
+    },
+    "tips": {
+      "step1": {
+        "title": "Ajoutez Votre Premier Client",
+        "description": "Commencez par ajouter les informations client pour une facturation plus rapide",
+        "action": "Ajouter un Client →"
+      },
+      "step2": {
+        "title": "Créez Votre Première Facture",
+        "description": "Choisissez parmi nos modèles professionnels et personnalisez selon vos besoins",
+        "action": "Créer une Facture →"
+      },
+      "step3": {
+        "title": "Suivez Votre Entreprise",
+        "description": "Surveillez vos revenus et l'état des paiements depuis ce tableau de bord",
+        "action": "En Savoir Plus →"
+      },
+      "proTip": {
+        "title": "Conseil Pro",
+        "description": "Gagnez du temps en créant des modèles de factures pour les clients et services récurrents",
+        "action": "Explorer les Modèles"
+      }
+    },
+    "guest": {
+      "hero": {
+        "title": "Facturation Professionnelle Simplifiée",
+        "subtitle": "Créez de belles factures, suivez les paiements et gérez votre entreprise avec SwiftFacture"
+      },
+      "buttons": {
+        "getStarted": "Commencer Gratuitement",
+        "learnMore": "En Savoir Plus"
+      },
+      "features": {
+        "invoicing": {
+          "title": "Facturation Intelligente",
+          "description": "Créez des factures professionnelles en quelques minutes avec nos beaux modèles et l'automatisation intelligente"
+        },
+        "customers": {
+          "title": "Gestion Client",
+          "description": "Gardez une trace de tous vos clients, leurs coordonnées et l'historique des paiements en un seul endroit"
+        },
+        "analytics": {
+          "title": "Insights Métier",
+          "description": "Suivez vos revenus, surveillez l'état des paiements et obtenez des informations pour développer votre entreprise"
+        }
+      },
+      "benefits": {
+        "productivity": {
+          "title": "Boostez Votre Productivité",
+          "subtitle": "Inscrivez-vous pour débloquer des fonctionnalités puissantes qui vous font économiser des heures chaque semaine",
+          "feature1": "Sauvegarder les Informations Client",
+          "feature1Desc": "Ne retapez plus jamais les détails client avec notre base de données client",
+          "feature2": "Bibliothèque de Modèles",
+          "feature2Desc": "Accédez à des modèles de factures professionnels pour chaque secteur",
+          "feature3": "Suivi des Paiements",
+          "feature3Desc": "Surveillez quelles factures sont payées, en attente ou en retard",
+          "cta": "S'inscrire pour Gagner du Temps"
+        },
+        "business": {
+          "title": "Développez Votre Entreprise",
+          "subtitle": "Outils professionnels pour vous aider à être payé plus rapidement et paraître plus crédible",
+          "feature1": "Image de Marque Professionnelle",
+          "feature1Desc": "Ajoutez votre logo et vos couleurs de marque à chaque facture",
+          "feature2": "Analyses de Revenus",
+          "feature2Desc": "Voyez vos tendances de revenus et identifiez vos meilleurs clients",
+          "feature3": "Support Multilingue",
+          "feature3Desc": "Créez des factures en français et en anglais pour les clients internationaux",
+          "cta": "Commencer à Grandir Aujourd'hui"
+        }
+      },
+      "tryNow": {
+        "title": "Vous Voulez Essayer Avant de Vous Inscrire ?",
+        "description": "Explorez nos modèles de factures et créez un exemple de facture pour voir comme c'est facile",
+        "tryInvoice": "Essayer de Créer une Facture",
+        "tryReceipt": "Essayer de Créer un Reçu",
+        "note": "Inscrivez-vous pour sauvegarder votre travail et accéder à toutes les fonctionnalités"
+      }
+    },
+    "recentActivity": {
+      "title": "Activité récente",
+      "invoicePaid": "Facture payée",
+      "newInvoiceCreated": "Nouvelle facture créée",
+      "receiptGenerated": "Reçu généré",
+      "timeAgo": {
+        "hoursAgo": "il y a {{count}} heure",
+        "hoursAgo_plural": "il y a {{count}} heures",
+        "dayAgo": "il y a {{count}} jour",
+        "dayAgo_plural": "il y a {{count}} jours"
+      }
+    },
+    "buttons": {
+      "createReceipt": "Créer un reçu",
+      "newInvoice": "Nouvelle facture"
+    }
+  },
+  "estimate": {
+    "title": "Devis",
+    "subtitle": "Créer et gérer vos devis",
+    "createNew": "Créer un nouveau devis",
+    "form": {
+      "estimateNumber": "Numéro de devis",
+      "company": "Entreprise",
+      "customer": "Client",
+      "issueDate": "Date d'émission",
+      "validUntil": "Valide jusqu'au",
+      "currency": "Devise",
+      "taxRate": "Taux de taxe (%)",
+      "discount": "Remise",
+      "notes": "Notes",
+      "status": "Statut",
+      "items": "Articles",
+      "description": "Description",
+      "quantity": "Quantité",
+      "price": "Prix",
+      "total": "Total"
+    },
+    "statuses": {
+      "draft": "Brouillon",
+      "sent": "Envoyé",
+      "accepted": "Accepté",
+      "declined": "Refusé"
+    },
+    "actions": {
+      "save": "Enregistrer le devis",
+      "convertToInvoice": "Convertir en facture",
+      "preview": "Aperçu",
+      "download": "Télécharger PDF",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "duplicate": "Dupliquer",
+      "send": "Envoyer"
+    },
+    "search": "Rechercher des devis par numéro, client ou notes...",
+    "tabs": {
+      "all": "Tous",
+      "recent": "Récents"
+    },
+    "table": {
+      "number": "Numéro",
+      "customer": "Client",
+      "date": "Date",
+      "validUntil": "Valide jusqu'au",
+      "amount": "Montant",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "messages": {
+      "noEstimates": "Aucun devis trouvé",
+      "saved": "Devis enregistré avec succès",
+      "deleted": "Devis supprimé avec succès",
+      "converted": "Devis converti en facture"
+    }
+  },
+  "receipt": {
+    "title": "Reçus",
+    "subtitle": "Créer et gérer vos reçus",
+    "createNew": "Créer un nouveau reçu",
+    "form": {
+      "receiptNumber": "Numéro de reçu",
+      "company": "Entreprise",
+      "customer": "Client",
+      "date": "Date",
+      "paymentMethod": "Mode de paiement",
+      "items": "Articles",
+      "description": "Description",
+      "amount": "Montant",
+      "total": "Total"
+    },
+    "paymentMethods": {
+      "cash": "Espèces",
+      "card": "Carte",
+      "bankTransfer": "Virement bancaire",
+      "check": "Chèque",
+      "other": "Autre"
+    },
+    "actions": {
+      "save": "Enregistrer le reçu",
+      "preview": "Aperçu",
+      "download": "Télécharger PDF",
+      "print": "Imprimer"
+    }
+  },
+  "customers": {
+    "title": "Clients",
+    "subtitle": "Gérer votre base de données clients",
+    "addNew": "Ajouter un nouveau client",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "city": "Ville",
+      "zipCode": "Code postal",
+      "country": "Pays",
+      "taxId": "N° TVA",
+      "notes": "Notes"
+    },
+    "search": "Rechercher des clients...",
+    "table": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "totalInvoices": "Total factures",
+      "totalAmount": "Montant total",
+      "actions": "Actions"
+    },
+    "actions": {
+      "save": "Enregistrer le client",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "viewInvoices": "Voir les factures"
+    },
+    "messages": {
+      "noCustomers": "Aucun client trouvé",
+      "saved": "Client enregistré avec succès",
+      "deleted": "Client supprimé avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce client ?"
+    }
+  },
+  "templates": {
+    "title": "Modèles",
+    "subtitle": "Choisissez parmi nos modèles de factures professionnels",
+    "preview": "Aperçu",
+    "select": "Sélectionner le modèle",
+    "categories": {
+      "modern": "Moderne",
+      "classic": "Classique",
+      "minimalist": "Minimaliste",
+      "professional": "Professionnel"
+    }
+  },
+  "invoice": {
+    "title": "Facture",
+    "billTo": "Facturer à",
+    "shipTo": "Expédier à",
+    "invoiceNumber": "Numéro de facture",
+    "invoiceDate": "Date de facture",
+    "dueDate": "Date d'échéance",
+    "items": "Articles",
+    "description": "Description",
+    "quantity": "Qté",
+    "rate": "Taux",
+    "amount": "Montant",
+    "subtotal": "Sous-total",
+    "tax": "Taxe",
+    "discount": "Remise",
+    "total": "Total",
+    "notes": "Notes",
+    "terms": "Conditions générales",
+    "paymentInstructions": "Instructions de paiement"
+  },
+  "index": {
+    "clearForm": "Effacer le formulaire",
+    "fillDummyData": "Remplir avec des données d'exemple",
+    "receiptGenerator": "Générateur de reçus",
+    "switchToReceipt": "Basculer vers le générateur de reçus",
+    "invoiceInformation": "Informations de la facture",
+    "yourCompany": "Votre entreprise",
+    "totals": "Totaux",
+    "subTotal": "Sous-total",
+    "taxRate": "Taux de taxe (%)",
+    "taxAmount": "Montant de la taxe",
+    "grandTotal": "Total général",
+    "notes": "Notes",
+    "refreshNotes": "Actualiser les notes",
+    "notesPlaceholder": "Ajouter des notes ou des instructions spéciales...",
+    "chooseTemplate": "Choisir un modèle",
+    "template": "Modèle",
+    "livePreview": "Aperçu en direct",
+    "sendEmail": "Envoyer par email",
+    "print": "Imprimer",
+    "downloadPDF": "Télécharger le PDF",
+    "livePreviewTip": "Mises à jour de l'aperçu en direct",
+    "livePreviewHelp": "Votre aperçu de facture se met à jour en temps réel pendant que vous remplissez le formulaire. Utilisez le menu déroulant ci-dessus pour basculer entre les modèles.",
+    "templateSelectionTip": "Conseil de sélection de modèle",
+    "templateSelectionHelp": "Cliquez sur n'importe quel modèle pour prévisualiser à quoi ressemblera votre facture. Vous pouvez changer de modèle à tout moment."
+  },
+  "receiptPage": {
+    "title": "Reçus SwiftFacture",
+    "generatingPDF": "Génération du PDF...",
+    "downloadReceiptPDF": "Télécharger le PDF du reçu",
+    "sendViaEmail": "Envoyer par email",
+    "printReceipt": "Imprimer le reçu",
+    "switchToInvoice": "Basculer vers le générateur de factures",
+    "yourCompany": "Votre entreprise",
+    "name": "Nom",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "gstNo": "N° de TPS",
+    "generateNewGST": "Générer un nouveau numéro de TPS",
+    "cashier": "Caissier",
+    "billTo": "Facturer à",
+    "invoiceInformation": "Informations de la facture",
+    "invoiceNumber": "Numéro de facture",
+    "invoiceDate": "Date de facture",
+    "totals": "Totaux",
+    "subTotal": "Sous-total",
+    "tax": "Taxe (%)",
+    "taxAmount": "Montant de la taxe",
+    "grandTotal": "Total général",
+    "notes": "Notes",
+    "refreshNotes": "Actualiser les notes",
+    "notesPlaceholder": "Ajouter des notes ou des instructions spéciales...",
+    "footer": "Pied de page",
+    "refreshFooter": "Actualiser le pied de page",
+    "footerPlaceholder": "Ajouter un message de pied de page...",
+    "currency": "Devise",
+    "receiptTheme": "Thème du reçu",
+    "previewAndPrint": "Aperçu et impression"
+  },
+  "templatePage": {
+    "backToSwiftFacture": "Retour à SwiftFacture",
+    "generatingPDF": "Génération du PDF...",
+    "downloadPDF": "Télécharger le PDF",
+    "invoicePreview": "Aperçu de la facture",
+    "chooseTemplateStyle": "Choisir le style de modèle",
+    "loading": "Chargement...",
+    "loadSampleData": "Charger les données d'exemple",
+    "createNewInvoice": "Créer une nouvelle facture",
+    "sendEmail": "Envoyer par email",
+    "printInvoice": "Imprimer la facture"
+  },
+  "estimatePage": {
+    "title": "Gestionnaire de factures et devis",
+    "subtitle": "Créez, gérez et suivez vos devis et factures",
+    "createNewEstimate": "Créer un nouveau devis",
+    "savedEstimates": "Devis sauvegardés",
+    "manageExistingEstimates": "Gérez vos devis existants",
+    "searchPlaceholder": "Rechercher des devis par numéro, client ou notes...",
+    "filterByCurrency": "Filtrer par devise",
+    "filterByStatus": "Filtrer par statut",
+    "all": "Tous",
+    "pending": "En attente",
+    "sent": "Envoyé",
+    "accepted": "Accepté",
+    "declined": "Refusé",
+    "totalValue": "Valeur totale",
+    "number": "NUMÉRO",
+    "date": "DATE",
+    "customer": "CLIENT",
+    "total": "TOTAL",
+    "status": "STATUT",
+    "actions": "ACTIONS",
+    "preview": "Aperçu",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "closePreview": "Fermer l'aperçu",
+    "notLoggedInMessage": "Vous n'êtes pas connecté. Utilisez admin/admin sur la page de connexion pour accéder à toutes les fonctionnalités.",
+    "goToLogin": "Aller à la connexion",
+    "estimateDetails": "Détails du devis",
+    "company": "Entreprise",
+    "estimateNumber": "Numéro de devis",
+    "issueDate": "Date d'émission",
+    "validUntil": "Valide jusqu'au",
+    "currency": "Devise",
+    "taxPercent": "Taxe %",
+    "discountPercent": "Remise %",
+    "items": "Articles",
+    "addItem": "Ajouter un article",
+    "description": "Description",
+    "quantity": "Qté",
+    "rate": "Taux",
+    "amount": "Montant",
+    "removeItem": "Supprimer l'article",
+    "notes": "Notes",
+    "notesPlaceholder": "Ajouter des notes ou des conditions...",
+    "summary": "Résumé",
+    "subtotal": "Sous-total",
+    "tax": "Taxe",
+    "discount": "Remise",
+    "grandTotal": "Total général",
+    "saveEstimate": "Sauvegarder le devis",
+    "cancel": "Annuler",
+    "fillSampleData": "Remplir avec des données d'exemple",
+    "downloadPDF": "Télécharger le PDF",
+    "sendEstimate": "Envoyer le devis"
+  },
+  "invoiceTemplate": {
+    "invoice": "FACTURE",
+    "invoiceNumber": "Numéro de facture",
+    "invoiceDate": "Date de facture",
+    "dueDate": "Date d'échéance",
+    "billTo": "Facturer à",
+    "shipTo": "Expédier à",
+    "item": "Article",
+    "description": "Description",
+    "quantity": "Quantité",
+    "qty": "Qté",
+    "unitPrice": "Prix unitaire",
+    "rate": "Taux",
+    "amount": "Montant",
+    "total": "Total",
+    "subtotal": "Sous-total",
+    "tax": "Taxe",
+    "discount": "Remise",
+    "grandTotal": "Total général",
+    "notes": "Notes",
+    "terms": "Termes et conditions",
+    "thankyou": "Merci pour votre confiance !",
+    "paymentInstructions": "Instructions de paiement",
+    "na": "N/D",
+    "operationType": "Type d'opération",
+    "orderNumber": "N° de commande",
+    "sender": "Vendeur",
+    "receiver": "Client",
+    "unit": "Unité",
+    "vatRate": "Taux TVA",
+    "totalVat": "TVA totale",
+    "totalAmount": "Montant total",
+    "name": "Nom",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "siret": "SIRET",
+    "tva": "N° TVA",
+    "exportPdf": "Exporter en PDF",
+    "togglePreview": "Basculer l'aperçu",
+    "defaultOperationType": "Vente de marchandises",
+    "defaultPaymentTerms": "Règlement à 30 jours",
+    "defaultNotes": "Merci pour votre confiance.",
+    "defaultTerms": "Conditions générales de vente disponibles sur demande.",
+    "downloadPdf": "Télécharger PDF",
+    "generating": "Génération...",
+    "editMode": "Mode Édition",
+    "preview": "Aperçu",
+    "sendEmail": "Envoyer par Email",
+    "print": "Imprimer"
+  },
+  "receiptTemplate": {
+    "receipt": "REÇU",
+    "invoiceNumber": "Facture",
+    "date": "Date",
+    "customer": "Client",
+    "cashier": "Caissier",
+    "createdBy": "Créé par",
+    "item": "Article",
+    "qty": "Qté",
+    "price": "Prix",
+    "total": "Total",
+    "subtotal": "Sous-total",
+    "tax": "Taxe",
+    "grandTotal": "Total",
+    "taxSummary": "Résumé des taxes",
+    "type": "Type",
+    "rate": "Taux",
+    "totalAmt": "Montant total",
+    "taxAmt": "Montant de taxe",
+    "notes": "Notes",
+    "thankyou": "Merci pour votre confiance !",
+    "na": "N/D"
+  },
+  "profile": {
+    "title": "Profil",
+    "personalInfo": "Informations Personnelles",
+    "accountSettings": "Paramètres du Compte",
+    "editProfile": "Modifier le Profil",
+    "viewProfile": "Voir le Profil",
+    "settings": "Paramètres",
+    "adminDashboard": "Tableau de Bord Admin",
+    "signOut": "Se Déconnecter",
+    "signingOut": "Déconnexion...",
+    "profilePicture": "Photo de Profil",
+    "changeAvatar": "Changer l'Avatar",
+    "uploading": "Téléchargement...",
+    "removePreview": "Supprimer l'Aperçu",
+    "avatarGuidelines": "Formats supportés : JPG, PNG, GIF. Taille max : 5Mo.",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "fullName": "Nom Complet",
+    "enterFirstName": "Entrez votre prénom",
+    "enterLastName": "Entrez votre nom",
+    "emailCannotChange": "L'adresse email ne peut pas être modifiée",
+    "updating": "Mise à jour...",
+    "saveChanges": "Sauvegarder les Modifications",
+    "joinedDate": "Inscrit",
+    "lastSignIn": "Dernière Connexion",
+    "verified": "Vérifié",
+    "notVerified": "Non Vérifié",
+    "changePassword": "Changer le Mot de Passe",
+    "changePasswordDesc": "Mettre à jour votre mot de passe",
+    "twoFactor": "Authentification à Deux Facteurs",
+    "twoFactorDesc": "Ajouter une couche de sécurité supplémentaire",
+    "change": "Changer",
+    "enable": "Activer"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "description": "Personnalisez votre expérience et gérez vos préférences",
+    "save": "Sauvegarder les Modifications",
+    "reset": "Réinitialiser par Défaut",
+    "saved": "Paramètres sauvegardés avec succès",
+    "saveError": "Échec de la sauvegarde des paramètres",
+    "unsavedChanges": "Vous avez des modifications non sauvegardées",
+    "exportSuccess": "Paramètres exportés avec succès",
+    "exportError": "Échec de l'export des paramètres",
+    "importSuccess": "Paramètres importés avec succès",
+    "importError": "Échec de l'import des paramètres",
+    "userInfo": "Connecté en tant que {{email}}",
+    "lastLogin": "Dernière connexion : {{date}}",
+    "appearance": {
+      "title": "Apparence",
+      "description": "Personnalisez l'apparence de l'application"
+    },
+    "theme": {
+      "title": "Thème",
+      "current": "Thème actuel",
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système"
+    },
+    "language": {
+      "title": "Langue",
+      "select": "Sélectionner la langue"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Gérez vos préférences de notification",
+      "email": "Notifications Email",
+      "emailDesc": "Recevoir les mises à jour par email",
+      "push": "Notifications Push",
+      "pushDesc": "Recevoir les notifications push du navigateur",
+      "invoiceReminders": "Rappels de Factures",
+      "invoiceRemindersDesc": "Être notifié des échéances de factures",
+      "paymentAlerts": "Alertes de Paiement",
+      "paymentAlertsDesc": "Être notifié lors de la réception des paiements"
+    },
+    "business": {
+      "title": "Préférences Commerciales",
+      "description": "Configurez vos paramètres commerciaux et valeurs par défaut",
+      "currency": "Devise par Défaut",
+      "dateFormat": "Format de Date",
+      "invoicePrefix": "Préfixe de Numéro de Facture",
+      "autoSave": "Sauvegarde automatique",
+      "autoSaveDesc": "Sauvegarder automatiquement votre travail"
+    },
+    "preferences": {
+      "compactMode": "Mode Compact",
+      "compactModeDesc": "Utiliser des éléments d'interface plus petits"
+    },
+    "data": {
+      "title": "Gestion des Données",
+      "description": "Exporter, importer et gérer vos données",
+      "export": "Exporter les Paramètres",
+      "exportButton": "Exporter les Données",
+      "import": "Importer les Paramètres",
+      "importButton": "Importer les Données"
+    },
+    "privacy": {
+      "title": "Confidentialité et Sécurité",
+      "analytics": "Analytiques",
+      "analyticsDesc": "Aider à améliorer l'app en partageant les données d'usage",
+      "crashReports": "Rapports de Plantage",
+      "crashReportsDesc": "Envoyer automatiquement les rapports de plantage pour corriger les problèmes"
+    }
+  },
+  "admin": {
+    "title": "Tableau de Bord Admin",
+    "access": {
+      "title": "Accès Refusé",
+      "message": "Vous n'avez pas la permission d'accéder au tableau de bord administrateur."
+    },
+    "search": {
+      "placeholder": "Rechercher utilisateurs, organisations, factures..."
+    },
+    "navigation": {
+      "home": "Accueil",
+      "goToHome": "Aller à l'accueil"
+    },
+    "profile": {
+      "admin": "Admin",
+      "settings": "Paramètres",
+      "profileSettings": "Paramètres du Profil",
+      "logout": "Déconnexion"
+    },
+    "footer": {
+      "support": "Support"
+    },
+    "sidebar": {
+      "dashboard": "Tableau de Bord",
+      "users": "Utilisateurs",
+      "organizations": "Organisations",
+      "subscriptions": "Abonnements",
+      "documents": "Documents",
+      "clients": "Clients",
+      "support": "Support",
+      "monitoring": "Surveillance",
+      "settings": "Paramètres",
+      "systemSettings": "Paramètres Système",
+      "userSettings": "Paramètres",
+      "account": "Compte",
+      "database": "Base de Données",
+      "management": "Gestion",
+      "expand": "Développer la barre latérale",
+      "collapse": "Réduire la barre latérale"
+    },
+    "dashboard": {
+      "title": "Tableau de Bord Admin",
+      "subtitle": "Aperçu des métriques de la plateforme et activité récente",
+      "metrics": {
+        "totalUsers": "Total Utilisateurs",
+        "totalCustomers": "Total Clients",
+        "totalRevenue": "Revenus Totaux",
+        "organizations": "Organisations",
+        "activeTrials": "Essais Actifs",
+        "monthlyRevenue": "Revenus Mensuels",
+        "vs_last_month": "vs mois dernier"
+      },
+      "charts": {
+        "revenue": "Tendance des Revenus Mensuels",
+        "conversion": "Conversion Essai vers Payant",
+        "placeholder": "Espace réservé graphique - intégrer avec Chart.js/Recharts"
+      },
+      "activity": {
+        "title": "Activité Récente",
+        "noActivity": "Aucune activité récente",
+        "types": {
+          "signup": "Nouvel utilisateur inscrit",
+          "trial_started": "Essai commencé",
+          "subscription": "Nouvel abonnement",
+          "invoice_created": "Facture créée",
+          "estimate_created": "Devis créé",
+          "support_ticket": "Ticket de support ouvert"
+        }
+      }
+    },
+    "users": {
+      "title": "Gestion des Utilisateurs",
+      "subtitle": "Gérer tous les utilisateurs de la plateforme",
+      "search": {
+        "placeholder": "Rechercher par nom, email ou organisation..."
+      },
+      "filters": {
+        "allStatuses": "Tous les Statuts",
+        "active": "Actif",
+        "trial": "Essai",
+        "suspended": "Suspendu",
+        "allRoles": "Tous les Rôles",
+        "owner": "Propriétaire",
+        "admin": "Admin",
+        "user": "Utilisateur"
+      },
+      "table": {
+        "user": "Utilisateur",
+        "role": "Rôle",
+        "organization": "Organisation",
+        "status": "Statut",
+        "lastLogin": "Dernière Connexion",
+        "actions": "Actions"
+      },
+      "status": {
+        "active": "Actif",
+        "trial": "Essai",
+        "suspended": "Suspendu"
+      },
+      "actions": {
+        "addUser": "Ajouter Utilisateur"
+      },
+      "confirmDelete": "Êtes-vous sûr de vouloir supprimer cet utilisateur ?",
+      "deleteError": "Échec de la suppression de l'utilisateur",
+      "passwordResetSuccess": "Email de réinitialisation du mot de passe envoyé avec succès",
+      "passwordResetError": "Échec de la réinitialisation du mot de passe",
+      "pagination": {
+        "showing": "Affichage de {{start}} à {{end}} sur {{total}} utilisateurs",
+        "previous": "Précédent",
+        "next": "Suivant"
+      },
+      "noResults": "Aucun utilisateur trouvé correspondant à vos critères."
+    },
+    "organizations": {
+      "title": "Gestion des Organisations",
+      "subtitle": "Gérer toutes les organisations de la plateforme",
+      "search": {
+        "placeholder": "Rechercher par nom d'organisation ou propriétaire..."
+      },
+      "filters": {
+        "allStatuses": "Tous les Statuts",
+        "active": "Actif",
+        "trial": "Essai",
+        "suspended": "Suspendu"
+      },
+      "table": {
+        "organization": "Organisation",
+        "owner": "Propriétaire",
+        "members": "Membres",
+        "plan": "Plan",
+        "status": "Statut",
+        "stats": "Statistiques",
+        "actions": "Actions",
+        "created": "Créé",
+        "trialEnds": "Fin de l'essai",
+        "invoices": "factures",
+        "clients": "clients"
+      },
+      "status": {
+        "active": "Actif",
+        "trial": "Essai",
+        "suspended": "Suspendu"
+      },
+      "actions": {
+        "addOrganization": "Ajouter Organisation"
+      },
+      "noResults": "Aucune organisation trouvée correspondant à vos critères."
+    },
+    "database": {
+      "title": "Gestion de Base de Données",
+      "subtitle": "Gérer les utilisateurs et les rôles",
+      "loading": "Chargement...",
+      "error": "Erreur lors du chargement des informations de la base de données",
+      "users": {
+        "title": "Utilisateurs",
+        "email": "Email",
+        "name": "Nom",
+        "created": "Créé",
+        "noUsers": "Aucun utilisateur trouvé"
+      },
+      "roles": {
+        "title": "Rôles Utilisateur",
+        "user": "Utilisateur",
+        "role": "Rôle",
+        "assignedAt": "Assigné le",
+        "actions": "Actions",
+        "noRoles": "Aucun rôle assigné",
+        "addRole": "Ajouter un Rôle",
+        "updateRole": "Mettre à Jour le Rôle",
+        "deleteRole": "Supprimer le Rôle",
+        "addSuccess": "Rôle ajouté avec succès",
+        "updateSuccess": "Rôle mis à jour avec succès",
+        "deleteSuccess": "Rôle supprimé avec succès",
+        "addError": "Erreur lors de l'ajout du rôle",
+        "updateError": "Erreur lors de la mise à jour du rôle",
+        "deleteError": "Erreur lors de la suppression du rôle",
+        "selectUser": "Sélectionner un utilisateur",
+        "selectRole": "Sélectionner un rôle",
+        "confirmDelete": "Êtes-vous sûr de vouloir supprimer ce rôle ?"
+      }
+    },
+    "subscriptions": {
+      "title": "Abonnements et Facturation",
+      "placeholder": "Panneau de gestion des abonnements - Bientôt disponible"
+    },
+    "documents": {
+      "title": "Gestion des Documents",
+      "placeholder": "Panneau de gestion des documents - Bientôt disponible"
+    },
+    "clients": {
+      "title": "Gestion des Clients",
+      "placeholder": "Panneau de gestion des clients - Bientôt disponible"
+    },
+    "support": {
+      "title": "Tickets de Support",
+      "placeholder": "Panneau de gestion des tickets de support - Bientôt disponible"
+    },
+    "monitoring": {
+      "title": "Surveillance Système",
+      "placeholder": "Panneau de surveillance système - Bientôt disponible"
+    },
+    "settings": {
+      "title": "Paramètres Admin",
+      "subtitle": "Configurer les paramètres de la plateforme et les préférences système",
+      "saveSuccess": "Paramètres sauvegardés avec succès",
+      "saveError": "Échec de la sauvegarde des paramètres",
+      "saveButton": "Sauvegarder les Paramètres",
+      "platform": {
+        "title": "Paramètres de la Plateforme",
+        "siteName": "Nom du Site",
+        "siteDescription": "Description du Site",
+        "allowRegistration": "Autoriser l'inscription de nouveaux utilisateurs",
+        "requireEmailVerification": "Exiger la vérification de l'e-mail",
+        "maintenanceMode": "Activer le mode maintenance",
+        "maxUsersPerAccount": "Nombre maximum d'utilisateurs par compte",
+        "defaultCurrency": "Devise par Défaut",
+        "defaultLanguage": "Langue par Défaut",
+        "timezone": "Fuseau Horaire par Défaut"
+      },
+      "email": {
+        "title": "Configuration Email",
+        "smtpHost": "Hôte SMTP",
+        "smtpPort": "Port SMTP",
+        "smtpUsername": "Nom d'utilisateur SMTP",
+        "smtpPassword": "Mot de passe SMTP",
+        "fromEmail": "Adresse Email d'Expédition",
+        "fromName": "Nom d'Expédition",
+        "enableEmailNotifications": "Activer les notifications par e-mail",
+        "welcomeEmailEnabled": "Envoyer des e-mails de bienvenue aux nouveaux utilisateurs",
+        "invoiceEmailEnabled": "Envoyer des notifications par e-mail pour les factures"
+      },
+      "security": {
+        "title": "Paramètres de Sécurité",
+        "passwordMinLength": "Longueur Minimale du Mot de Passe",
+        "sessionTimeout": "Délai d'Expiration de Session (heures)",
+        "sessionTimeoutDesc": "Nombre d'heures avant l'expiration des sessions utilisateur",
+        "maxLoginAttempts": "Tentatives de Connexion Maximales",
+        "requireSpecialChars": "Exiger des caractères spéciaux dans les mots de passe",
+        "requireNumbers": "Exiger des chiffres dans les mots de passe",
+        "enableTwoFactor": "Activer l'authentification à deux facteurs",
+        "allowPasswordReset": "Autoriser la réinitialisation du mot de passe par e-mail"
+      },
+      "notifications": {
+        "title": "Paramètres de Notification",
+        "emailDigestFrequency": "Fréquence du Résumé par Email",
+        "enableSystemNotifications": "Activer les notifications système",
+        "enableUserActivityLogs": "Enregistrer l'activité des utilisateurs",
+        "enableErrorReporting": "Activer le rapport d'erreurs",
+        "notifyAdminOnNewUser": "Notifier l'admin lors d'une nouvelle inscription",
+        "notifyAdminOnErrors": "Notifier l'admin lors d'erreurs système"
+      }
+    },
+    "account": {
+      "title": "Paramètres du Compte",
+      "subtitle": "Gérer votre profil et préférences de compte admin",
+      "profileUpdateSuccess": "Profil mis à jour avec succès",
+      "profileUpdateError": "Échec de la mise à jour du profil",
+      "passwordChangeSuccess": "Mot de passe changé avec succès",
+      "passwordChangeError": "Échec du changement de mot de passe",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+      "preferencesUpdateSuccess": "Préférences mises à jour avec succès",
+      "preferencesUpdateError": "Échec de la mise à jour des préférences",
+      "avatarTooLarge": "Le fichier avatar est trop volumineux (max 5MB)",
+      "saveProfile": "Sauvegarder le Profil",
+      "savePassword": "Changer le Mot de Passe",
+      "savePreferences": "Sauvegarder les Préférences",
+      "profile": {
+        "title": "Informations de Profil",
+        "firstName": "Prénom",
+        "lastName": "Nom de Famille",
+        "email": "Adresse Email",
+        "phone": "Numéro de Téléphone",
+        "jobTitle": "Titre du Poste",
+        "bio": "Biographie",
+        "bioPlaceholder": "Parlez-nous un peu de vous...",
+        "avatarHint": "Cliquez pour télécharger un nouvel avatar (max 5MB, JPG/PNG)",
+        "emailDisabled": "L'email ne peut pas être modifié pour des raisons de sécurité"
+      },
+      "password": {
+        "title": "Changer le Mot de Passe",
+        "current": "Mot de Passe Actuel",
+        "new": "Nouveau Mot de Passe",
+        "confirm": "Confirmer le Nouveau Mot de Passe",
+        "requirements": "Le mot de passe doit contenir au moins 8 caractères avec des chiffres et des caractères spéciaux"
+      },
+      "preferences": {
+        "title": "Préférences",
+        "language": "Langue Préférée",
+        "timezone": "Fuseau Horaire",
+        "dateFormat": "Format de Date",
+        "timeFormat": "Format d'Heure",
+        "currency": "Devise Préférée",
+        "digestFrequency": "Fréquence des Emails de Résumé",
+        "receiveEmailNotifications": "Recevoir les notifications par e-mail",
+        "receiveSystemAlerts": "Recevoir les alertes système",
+        "receiveDashboardDigest": "Recevoir les e-mails de résumé du tableau de bord"
+      },
+      "security": {
+        "title": "Aperçu de la Sécurité",
+        "twoFactor": "Authentification à Deux Facteurs",
+        "twoFactorEnabled": "L'authentification à deux facteurs est activée",
+        "twoFactorDisabled": "L'authentification à deux facteurs est désactivée",
+        "enable": "Activer",
+        "disable": "Désactiver",
+        "activeSessions": "Sessions Actives",
+        "activeSessionsCount": "Vous avez {{count}} session(s) active(s)",
+        "manageSessions": "Gérer les Sessions",
+        "lastPasswordChange": "Dernier Changement de Mot de Passe",
+        "never": "Jamais"
+      }
+    }
+  },
+  "frenchInvoiceDemo": {
+    "title": "Modèle de Facture Française",
+    "subtitle": "Modèle de facture entièrement personnalisable avec style français professionnel. Contrôlez la visibilité de chaque section et colonne selon vos besoins.",
+    "buttons": {
+      "hideSettings": "Masquer les paramètres",
+      "showSettings": "Personnaliser la facture"
+    },
+    "sections": {
+      "customizationOptions": "Options de personnalisation",
+      "visibleSections": "Sections visibles",
+      "tableColumns": "Colonnes du tableau",
+      "formatOptions": "Format et devise",
+      "quickPresets": "Modèles rapides",
+      "preview": "Aperçu de la facture"
+    },
+    "fields": {
+      "invoiceNumber": "Numéro de facture",
+      "dueDate": "Date d'échéance",
+      "operationType": "Type d'opération",
+      "orderNumber": "Numéro de commande",
+      "senderInfo": "Informations vendeur",
+      "receiverInfo": "Informations client",
+      "totalsSection": "Section totaux",
+      "paymentInfo": "Informations de paiement",
+      "footer": "Pied de page",
+      "notes": "Notes",
+      "terms": "Conditions",
+      "date": "Date",
+      "quantity": "Quantité",
+      "unit": "Unité",
+      "vat": "TVA",
+      "currency": "Devise",
+      "locale": "Locale"
+    },
+    "currencies": {
+      "euro": "Euro (€)",
+      "dollar": "Dollar ($)"
+    },
+    "locales": {
+      "french": "Français (France)",
+      "english": "English (US)"
+    },
+    "presets": {
+      "complete": "Facture complète",
+      "simplified": "Facture simplifiée",
+      "quote": "Devis"
+    }
+  },
+  "frenchInvoiceCTA": {
+    "title": "Vous voulez une facture entièrement personnalisable ?",
+    "description": "Essayez notre modèle de facture professionnel de style français avec des options de personnalisation avancées, une visibilité de section dynamique et un export PDF.",
+    "demoTitle": "Modèle de Facture Française Personnalisable",
+    "button": "Essayer ce Modèle",
+    "features": {
+      "customizable": "Entièrement Personnalisable",
+      "professional": "Style Professionnel",
+      "multilingual": "Multilingue",
+      "pdfExport": "Export PDF"
+    }
+  }
+}

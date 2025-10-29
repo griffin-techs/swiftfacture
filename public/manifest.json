@@ -1,0 +1,16 @@
+{
+  "name": "SwiftFacture",
+  "short_name": "SwiftFacture",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "/logo/SwiftFactureLogo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
